@@ -1,0 +1,45 @@
+.holder {
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 90px 90px 0 0;
+    border: 5px solid black;
+    display: flex;
+    flex-wrap: wrap;
+}
+.item {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: 700;
+}
+.item:first-child {
+    background-color:rgb(229, 78, 78);
+    flex-grow: 2;
+    border-radius: 90px 0 0;
+    order: 1;
+    flex-basis: calc(100% / 2 );
+}
+.item:nth-child(n+2) {
+    background-color: rgb(50, 88, 169);
+    flex-grow: 1;
+    order: 4;
+}
+.item:nth-child(n+3) {
+    background-color: rgb(143, 50, 169);
+    flex-grow: 1;
+    order: 3;
+}
+.item:nth-child(n+4) {
+    background-color: rgb(56, 169, 50);
+    flex-grow: 1;
+    order: 5;
+}
+.item:last-child {
+    background-color: rgb(255, 230, 41);
+    flex-grow: 2;
+    border-radius: 0 90px 0 0;
+    order: 2;
+    flex-basis: calc(100% / 2 );
+}
